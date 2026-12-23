@@ -2,16 +2,34 @@
   "calendar_name": "Nanofiber Events",
   "events": [
     {
-      "description": "Abstract deadline for E-MRS 2027 Spring Meeting, including Symposium V: Electrospun fiber materials. Verify on the official E-MRS site before submitting.",
+      "description": "First-round abstract submission deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before submitting or registering.",
+      "end_exclusive": "2026-12-30",
+      "location": "Online submission",
+      "start": "2026-12-29",
+      "title": "Deadline: Materials 2027 / World Nano 2027 first-round abstract submission",
+      "uid": "materials-world-nano-2027-first-round-abstract-deadline@nanofiber-events",
+      "url": "https://magnusconferences.com/materials-science/"
+    },
+    {
+      "description": "Early-bird registration deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before registering.",
+      "end_exclusive": "2027-01-01",
+      "location": "Online registration",
+      "start": "2026-12-31",
+      "title": "Deadline: Materials 2027 / World Nano 2027 early-bird registration",
+      "uid": "materials-world-nano-2027-early-bird-deadline@nanofiber-events",
+      "url": "https://magnusconferences.com/materials-science/"
+    },
+    {
+      "description": "Abstract submission deadline for the E-MRS 2027 Spring Meeting & Exhibit (17-21 May 2027, Convention & Exhibition Centre of Strasbourg, France), including Symposium V: Electrospun fiber materials. Deadline is 23:59 Paris time; late abstracts will not be accepted. Abstracts are limited to 3,000 characters, plain text, with no submission fee.",
       "end_exclusive": "2027-01-21",
       "location": "Online submission",
       "start": "2027-01-20",
       "title": "Deadline: E-MRS 2027 Spring Meeting abstract submission",
       "uid": "e-mrs-2027-abstract-deadline@nanofiber-events",
-      "url": "https://nanohelp.eu/e-mrs-2027-spring-meeting-strasbourg/"
+      "url": "https://www.european-mrs.com/meetings/2027-spring/practical-information"
     },
     {
-      "description": "Exhibitor early-bird deadline for CINTE Techtextil China 2027 in Shanghai.",
+      "description": "Exhibitor early-bird deadline for CINTE Techtextil China 2027 (31 Aug-2 Sep 2027, Shanghai New International Expo Centre). Relevant to technical textiles, nonwovens, filtration and processing equipment; the 2026 edition had an electrospun nanofiber materials zone.",
       "end_exclusive": "2027-01-23",
       "location": "Online",
       "start": "2027-01-22",
@@ -20,25 +38,25 @@
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
     },
     {
-      "description": "Relevant mainly for electrospinning equipment for nanofibrous medical materials (Fluidnatek systems).",
+      "description": "Medical design and manufacturing exhibition and conference at Anaheim Convention Center. Relevant mainly for electrospinning equipment and nanofibrous medical materials, including Fluidnatek systems. Expo hours listed by the organizer: 9-10 Feb 10:00-17:00 and 11 Feb 10:00-16:00.",
       "end_exclusive": "2027-02-12",
-      "location": "Anaheim, California, USA",
+      "location": "Anaheim Convention Center, Anaheim, California, USA",
       "start": "2027-02-09",
       "title": "MD&M West 2027",
       "uid": "mdm-west-2027@nanofiber-events",
-      "url": "https://www.nanoscience.com/tradeshows/medical-design-manufacturing-west-2026-feb-9-11-2027-anaheim-ca/"
+      "url": "https://www.mdmwest.com/"
     },
     {
-      "description": "Dedicated nanofibers stream. Verify organizer and programme quality before registering.",
+      "description": "Hybrid materials/nanotechnology conferences at Village Hotel Changi, Singapore, with nanofibers and nanowires covered in the scientific programme. Verify organizer and programme quality before registering. Organizer-listed dates include first-round abstract submission closing 29 Dec 2026 and early-bird registration closing 31 Dec 2026.",
       "end_exclusive": "2027-03-21",
-      "location": "Singapore and hybrid",
+      "location": "Village Hotel Changi, Singapore and online",
       "start": "2027-03-18",
       "title": "Nanofibers track at Materials 2027 / World Nano 2027",
       "uid": "materials-2027-nanofibers@nanofiber-events",
-      "url": "https://magnusconferences.com/materials-science/program/scientific-sessions/nanofibers"
+      "url": "https://magnusconferences.com/materials-science/"
     },
     {
-      "description": "Fiber/textile smart materials and nanofabrication; adjacent to nanofibers rather than filtration. Registration/abstract submission open; deadline and fee not stated on pages checked 2026-12-21.",
+      "description": "Nature Conference organized with Hong Kong Polytechnic University on fiber/textile smart materials, fiber-based electronics and photonics, and nanofabrication. Adjacent to nanofibers rather than filtration. Registration/abstract submission was open when checked on 21 Dec 2026; deadline and fee were not stated on the pages checked.",
       "end_exclusive": "2027-03-25",
       "location": "Hong Kong Polytechnic University, Hong Kong",
       "start": "2027-03-23",
@@ -47,7 +65,7 @@
       "url": "https://www.nature.com/naturecareers/event/12866744/-fiber-based-electronics-and-photonics/"
     },
     {
-      "description": "Major global nonwovens/engineered fabrics show. RISE conference alongside; Air Filter Media course 2027-03-22. Show-floor pass complimentary per official page; conference+show pass USD 795.",
+      "description": "Major global nonwovens and engineered fabrics exhibition and conference organized by INDA. RISE conference runs alongside; an Air Filter Media course is scheduled for 22 Mar 2027. When checked on 21 Dec 2026, the official page listed a complimentary show-floor pass and a USD 795 conference-plus-show pass.",
       "end_exclusive": "2027-03-26",
       "location": "Kansas City Convention Center, Kansas City, Missouri, USA",
       "start": "2027-03-23",
@@ -56,7 +74,7 @@
       "url": "https://ideashow.org/know-before-you-go/"
     },
     {
-      "description": "Speaker submission deadline according to the organizer page for BIO-CHINA 2027 in Beijing.",
+      "description": "Speaker submission deadline, according to the organizer page, for BIO-CHINA 2027, the 10th China International Biomaterials Conference & Exhibition (23-25 Apr 2027, Beijing). The event includes electrospinning nanofibers in medical and tissue-regeneration applications.",
       "end_exclusive": "2027-04-02",
       "location": "Online submission",
       "start": "2027-04-01",
@@ -65,7 +83,7 @@
       "url": "http://www.bio-china.net/"
     },
     {
-      "description": "Includes electrospinning nanofibers in medical and tissue-regeneration applications.",
+      "description": "10th China International Biomaterials Conference & Exhibition. Includes electrospinning nanofibers in medical and tissue-regeneration applications. Speaker submissions were listed as due 1 Apr 2027.",
       "end_exclusive": "2027-04-26",
       "location": "Beijing, China",
       "start": "2027-04-23",
@@ -74,16 +92,16 @@
       "url": "http://www.bio-china.net/"
     },
     {
-      "description": "Includes Symposium V: Electrospun fiber materials. Abstract deadline 2027-01-20.",
+      "description": "European Materials Research Society Spring Meeting & Exhibit, including Symposium V: Electrospun fiber materials. Abstract deadline is 20 Jan 2027 at 23:59 Paris time; online registration is listed as open until 10 May 2027 at 17:00 CET.",
       "end_exclusive": "2027-05-22",
-      "location": "Strasbourg, France",
+      "location": "Convention & Exhibition Centre of Strasbourg, France",
       "start": "2027-05-17",
       "title": "E-MRS 2027 Spring Meeting",
       "uid": "e-mrs-2027-spring@nanofiber-events",
-      "url": "https://nanohelp.eu/e-mrs-2027-spring-meeting-strasbourg/"
+      "url": "https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit"
     },
     {
-      "description": "Asia Nonwovens Exhibition & Conference. Filtration among exhibit/visitor profiles. Visitor cost/deadline not verified.",
+      "description": "Asia Nonwovens Exhibition & Conference, organized by ANFA/KNIC with Informa Markets Korea as fair manager. Filtration is among the exhibit and visitor profiles. Visitor cost and registration deadline were not verified when checked on 21 Dec 2026.",
       "end_exclusive": "2027-06-26",
       "location": "COEX Halls C&D, Seoul, South Korea",
       "start": "2027-06-23",
@@ -92,7 +110,7 @@
       "url": "https://www.nonwoven.org.tw/userUpload/files/ANEX2027_Brochure_ENG.pdf"
     },
     {
-      "description": "Technical textiles, nonwovens, filtration and processing equipment. The 2026 edition had an electrospun nanofiber materials zone covering production equipment and filtration applications.",
+      "description": "Technical textiles, nonwovens, filtration and processing-equipment exhibition in Shanghai. The 2026 edition had an electrospun nanofiber materials zone covering production equipment and filtration applications. Exhibitor early-bird deadline is 22 Jan 2027.",
       "end_exclusive": "2027-09-03",
       "location": "Shanghai New International Expo Centre, Shanghai, China",
       "start": "2027-08-31",
@@ -101,7 +119,7 @@
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
     },
     {
-      "description": "Filtration/separation exhibition and conference. Nonwovens short course 2027-11-15. Clashes with SINCE 2027 in Shanghai the same week.",
+      "description": "Filtration and separation exhibition and conference at Koelnmesse. A nonwovens short course is scheduled for 15 Nov 2027. This clashes with SINCE 2027 in Shanghai in the same week.",
       "end_exclusive": "2027-11-19",
       "location": "Koelnmesse, Cologne, Germany",
       "start": "2027-11-16",
@@ -110,7 +128,7 @@
       "url": "https://filtech.de/exhibition/visitor-registration/"
     },
     {
-      "description": "Shanghai International Nonwovens Exhibition; organizer focus includes filtration and separation. Clashes with FILTECH 2027 in Cologne the same week.",
+      "description": "Shanghai International Nonwovens Exhibition, a biennial nonwovens platform whose organizer focus includes filtration and separation. Visitor cost and deadline were not stated on the page checked on 21 Dec 2026. This clashes with FILTECH 2027 in Cologne in the same week.",
       "end_exclusive": "2027-11-20",
       "location": "Shanghai World Expo Exhibition and Convention Center, Shanghai, China",
       "start": "2027-11-17",

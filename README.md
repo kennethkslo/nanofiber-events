@@ -37,4 +37,9 @@ python3 generate_ics.py
 Commit both the updated `events.json` and regenerated
 `nanofiber-events.ics`.
 
+Events and known deadlines are separate all-day entries. Deadline titles begin
+with “Deadline:”. Each entry's description includes relevant details, dates,
+location, and the event website when available; the website is also stored in
+the iCalendar `URL` field.
+
 Only public event information belongs in this repository.
