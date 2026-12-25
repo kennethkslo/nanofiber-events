@@ -146,6 +146,15 @@
       "url": "http://www.bio-china.net/"
     },
     {
+      "title": "InnoEX 2027",
+      "start": "2027-04-13",
+      "end_exclusive": "2027-04-17",
+      "location": "Hong Kong Convention and Exhibition Centre, Hong Kong",
+      "description": "Hong Kong innovation and technology expo jointly organised by the Innovation, Technology and Industry Bureau and HKTDC, concurrent with the Hong Kong Electronics Fair (Spring). Relevant mainly for Hong Kong I&T visibility, partners and investor/ecosystem access rather than filtration buyers.",
+      "uid": "innoex-2027@nanofiber-events",
+      "url": "https://www.hktdc.com/event/innoex/en"
+    },
+    {
       "description": "10th China International Biomaterials Conference & Exhibition. Includes electrospinning nanofibers in medical and tissue-regeneration applications. Speaker submissions were listed as due 1 Apr 2027.",
       "end_exclusive": "2027-04-26",
       "location": "Beijing, China",
@@ -155,6 +164,15 @@
       "url": "http://www.bio-china.net/"
     },
     {
+      "title": "CIBF 2027 — China International Battery Fair",
+      "start": "2027-05-12",
+      "end_exclusive": "2027-05-15",
+      "location": "Shenzhen World Exhibition & Convention Center, Shenzhen, China",
+      "description": "Battery materials, separator, equipment and energy-storage exhibition. Adjacent relevance for nanofiber separator/media applications and GBA industrial partners; not a core air-filtration event.",
+      "uid": "cibf-2027@nanofiber-events",
+      "url": "https://en.jufair.com/exhibition/cibf/"
+    },
+    {
       "description": "European Materials Research Society Spring Meeting & Exhibit, including Symposium V: Electrospun fiber materials. Abstract deadline is 20 Jan 2027 at 23:59 Paris time; online registration is listed as open until 10 May 2027 at 17:00 CET.",
       "end_exclusive": "2027-05-22",
       "location": "Convention & Exhibition Centre of Strasbourg, France",
@@ -162,6 +180,24 @@
       "title": "E-MRS 2027 Spring Meeting",
       "uid": "e-mrs-2027-spring@nanofiber-events",
       "url": "https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit"
+    },
+    {
+      "title": "Hong Kong International Medical and Healthcare Fair 2027",
+      "start": "2027-05-17",
+      "end_exclusive": "2027-05-20",
+      "location": "Hong Kong Convention and Exhibition Centre, Hong Kong",
+      "description": "HKTDC medical and healthcare fair. Adjacent relevance for medical filtration, biomaterials and healthcare customers/partners; lower priority than dedicated nonwovens/filtration events.",
+      "uid": "hk-medical-healthcare-fair-2027@nanofiber-events",
+      "url": "https://eventist.com/happening/hong-kong-international-medical-and-healthcare-fair-may-2027/"
+    },
+    {
+      "title": "Shenzhen International Nanotechnology and Application Exhibition 2027",
+      "start": "2027-06-16",
+      "end_exclusive": "2027-06-19",
+      "location": "Shenzhen International Convention and Exhibition Center, Shenzhen, China",
+      "description": "Nanotechnology/new-materials exhibition cluster in Shenzhen, listed with co-located nano/graphene/materials events. A claimed co-located Asia filtration-materials branding was not independently verified when checked on 25 Dec 2026; verify exhibitor list and filtration relevance before travelling or exhibiting.",
+      "uid": "shenzhen-nanotech-application-2027@nanofiber-events",
+      "url": "https://www.globalomp.com/expo/32761"
     },
     {
       "description": "Asia Nonwovens Exhibition & Conference, organized by ANFA/KNIC with Informa Markets Korea as fair manager. Filtration is among the exhibit and visitor profiles. Visitor cost and registration deadline were not verified when checked on 21 Dec 2026.",
@@ -180,6 +216,33 @@
       "title": "CINTE Techtextil China 2027",
       "uid": "cinte-techtextil-china-2027@nanofiber-events",
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
+    },
+    {
+      "title": "ITMA 2027",
+      "start": "2027-09-16",
+      "end_exclusive": "2027-09-23",
+      "location": "Messegelände Hannover, Hannover, Germany",
+      "description": "Global textile and garment technology exhibition, including nonwovens and production machinery. Relevant for machine builders, nonwoven production technology and strategic partners; visitor registration was listed as opening in March 2027.",
+      "uid": "itma-2027@nanofiber-events",
+      "url": "https://www.itma.com/for-media/media/press-release-detail/itma-2027-stand-space-application-now-opens"
+    },
+    {
+      "title": "CHInano 2027",
+      "start": "2027-10-20",
+      "end_exclusive": "2027-10-23",
+      "location": "Suzhou International Expo Center, Suzhou, China",
+      "description": "China (Suzhou) International Nanotechnology Industry Expo. Relevant for nanotechnology commercialisation, materials, equipment, investors and startup competition routes; verify 2027 programme and competition deadlines before applying.",
+      "uid": "chinano-2027@nanofiber-events",
+      "url": "http://goferchina.com/en/exhibitions/expo-2027-10-20-73d1f64a-5296"
+    },
+    {
+      "title": "China Hi-Tech Fair (CHTF) 2027",
+      "start": "2027-11-15",
+      "end_exclusive": "2027-11-18",
+      "location": "Shenzhen World Exhibition & Convention Center, Shenzhen, China",
+      "description": "Large Shenzhen technology fair with exhibition, matchmaking and investment activity. Relevant for GBA visibility, government/industrial partners and investors; broad rather than filtration-specific, and immediately before SINCE/FILTECH week.",
+      "uid": "chtf-2027@nanofiber-events",
+      "url": "https://www.gd.gov.cn/gdywdt/tzdt/content/post_4986503.html"
     },
     {
       "description": "Filtration and separation exhibition and conference at Koelnmesse. A nonwovens short course is scheduled for 15 Nov 2027. This clashes with SINCE 2027 in Shanghai in the same week.",
