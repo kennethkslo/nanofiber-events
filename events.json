@@ -254,6 +254,15 @@
       "url": "https://eventist.com/happening/hong-kong-international-medical-and-healthcare-fair-may-2027/"
     },
     {
+      "title": "2027深圳国际纳米技术与应用展览会 / Shenzhen International Nanotechnology & Application Exhibition",
+      "start": "2027-06-16",
+      "end_exclusive": "2027-06-19",
+      "location": "Shenzhen International Convention and Exhibition Center, Shenzhen, China",
+      "description": "Verified on nanotech-expo.com: 2027 Shenzhen International Nanotechnology & Application Exhibition, 16-18 Jun 2027, Shenzhen World Exhibition & Convention Center (Bao’an). Organisers 亨劢会展（上海）有限公司 and 深圳励悦展览有限公司. Separate concurrent event from the Shenzhen Filtration Materials Exhibition on same dates/venue: different topic, organiser and contractor; neither site checked explicitly lists the other as formally co-located.",
+      "uid": "shenzhen-nanotech-application-2027@nanofiber-events",
+      "url": "http://nanotech-expo.com/"
+    },
+    {
       "title": "2027深圳国际过滤材料展览会 / GBA Filtration Materials Exhibition",
       "start": "2027-06-16",
       "end_exclusive": "2027-06-19",
@@ -270,15 +279,6 @@
       "description": "National supply-chain expo organised by CCPIT, with advanced manufacturing and clean-energy chains. Exhibitor invitations reported 16-20 Jun 2027; verify exact days on official site before booking travel.",
       "uid": "cisce-2027@nanofiber-events",
       "url": "https://en.cisce.org.cn/"
-    },
-    {
-      "title": "2027深圳国际纳米技术与应用展览会 / Shenzhen International Nanotechnology & Application Exhibition",
-      "start": "2027-06-16",
-      "end_exclusive": "2027-06-19",
-      "location": "Shenzhen International Convention and Exhibition Center, Shenzhen, China",
-      "description": "Verified on nanotech-expo.com: 2027 Shenzhen International Nanotechnology & Application Exhibition, 16-18 Jun 2027, Shenzhen World Exhibition & Convention Center (Bao’an). Organisers 亨劢会展（上海）有限公司 and 深圳励悦展览有限公司. Separate concurrent event from the Shenzhen Filtration Materials Exhibition on same dates/venue: different topic, organiser and contractor; neither site checked explicitly lists the other as formally co-located.",
-      "uid": "shenzhen-nanotech-application-2027@nanofiber-events",
-      "url": "http://nanotech-expo.com/"
     },
     {
       "description": "Asia Nonwovens Exhibition & Conference, organized by ANFA/KNIC with Informa Markets Korea as fair manager. Filtration is among the exhibit and visitor profiles. Visitor cost and registration deadline were not verified when checked on 21 Dec 2026.",
@@ -324,6 +324,15 @@
       "description": "Global textile and garment technology exhibition, including nonwovens and production machinery. Relevant for machine builders, nonwoven production technology and strategic partners; visitor registration was listed as opening in March 2027.",
       "uid": "itma-2027@nanofiber-events",
       "url": "https://www.itma.com/for-media/media/press-release-detail/itma-2027-stand-space-application-now-opens"
+    },
+    {
+      "title": "2027亚洲过滤材料展览会 / Asia Filtration Materials Exhibition (Shanghai)",
+      "start": "2027-09-20",
+      "end_exclusive": "2027-09-25",
+      "location": "National Exhibition and Convention Center (Shanghai), China",
+      "description": "Verified on ifse-china.com homepage: 2027 Asia Filtration Materials Exhibition, also presented as China (Shanghai) International Filtration Materials Exhibition, 20-24 Sep 2027 at National Exhibition and Convention Center (Shanghai), with CIIF 2027 branding. Host 东浩兰生（集团）有限公司; organiser 东浩兰生会展集团上海工业商务展览有限公司. Concurrent activity listed: China Filtration Materials Development Summit Forum.",
+      "uid": "shanghai-asia-filtration-materials-2027@nanofiber-events",
+      "url": "http://www.ifse-china.com/index.asp"
     },
     {
       "title": "Deadline [Soft]: FILTECH 2027 short-course early-bird fee ends",
