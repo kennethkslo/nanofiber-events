@@ -2,47 +2,47 @@
   "calendar_name": "Nanofiber Events",
   "events": [
     {
-      "description": "First-round abstract submission deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before submitting or registering.",
+      "description": "Hard deadline. First-round abstract submission deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before submitting or registering.",
       "end_exclusive": "2026-12-30",
       "location": "Online submission",
       "start": "2026-12-29",
-      "title": "Deadline: Materials 2027 / World Nano 2027 first-round abstract submission",
+      "title": "Deadline [Hard]: Materials 2027 / World Nano 2027 first-round abstract submission",
       "uid": "materials-world-nano-2027-first-round-abstract-deadline@nanofiber-events",
       "url": "https://magnusconferences.com/materials-science/"
     },
     {
-      "description": "Early-bird registration deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before registering.",
+      "description": "Soft deadline. Early-bird registration deadline for Materials 2027 / World Nano 2027 (18-20 Mar 2027, Village Hotel Changi, Singapore and online). The programme includes nanofibers/nanowires and related nanomaterials topics. Verify organizer and programme quality before registering.",
       "end_exclusive": "2027-01-01",
       "location": "Online registration",
       "start": "2026-12-31",
-      "title": "Deadline: Materials 2027 / World Nano 2027 early-bird registration",
+      "title": "Deadline [Soft]: Materials 2027 / World Nano 2027 early-bird registration",
       "uid": "materials-world-nano-2027-early-bird-deadline@nanofiber-events",
       "url": "https://magnusconferences.com/materials-science/"
     },
     {
-      "description": "Team formation and project/pitch-deck submission deadline for the 11th Hong Kong Techathon+ (finale 28-31 Jan 2027, Hong Kong Science Park). Co-organised by HKSTP and 15 Hong Kong tertiary institutions. The AI+ tracks include sustainability and new energy, and advanced manufacturing and microelectronics. Finale results are scheduled for 25 Jan 2027. Deadline is 23:59 Hong Kong time.",
+      "description": "Hard deadline. Team formation and project/pitch-deck submission deadline for the 11th Hong Kong Techathon+ (finale 28-31 Jan 2027, Hong Kong Science Park). Co-organised by HKSTP and 15 Hong Kong tertiary institutions. The AI+ tracks include sustainability and new energy, and advanced manufacturing and microelectronics. Finale results are scheduled for 25 Jan 2027. Deadline is 23:59 Hong Kong time.",
       "end_exclusive": "2027-01-12",
       "location": "Online submission",
       "start": "2027-01-11",
-      "title": "Deadline: Hong Kong Techathon+ team formation and pitch-deck submission",
+      "title": "Deadline [Hard]: Hong Kong Techathon+ team formation and pitch-deck submission",
       "uid": "hong-kong-techathon-2027-submission-deadline@nanofiber-events",
       "url": "https://www.hktechathon.com/zh-hk"
     },
     {
-      "description": "Abstract submission deadline for the E-MRS 2027 Spring Meeting & Exhibit (17-21 May 2027, Convention & Exhibition Centre of Strasbourg, France), including Symposium V: Electrospun fiber materials. Deadline is 23:59 Paris time; late abstracts will not be accepted. Abstracts are limited to 3,000 characters, plain text, with no submission fee.",
+      "description": "Hard deadline. Abstract submission deadline for the E-MRS 2027 Spring Meeting & Exhibit (17-21 May 2027, Convention & Exhibition Centre of Strasbourg, France), including Symposium V: Electrospun fiber materials. Deadline is 23:59 Paris time; late abstracts will not be accepted. Abstracts are limited to 3,000 characters, plain text, with no submission fee.",
       "end_exclusive": "2027-01-21",
       "location": "Online submission",
       "start": "2027-01-20",
-      "title": "Deadline: E-MRS 2027 Spring Meeting abstract submission",
+      "title": "Deadline [Hard]: E-MRS 2027 Spring Meeting abstract submission",
       "uid": "e-mrs-2027-abstract-deadline@nanofiber-events",
       "url": "https://www.european-mrs.com/meetings/2027-spring/practical-information"
     },
     {
-      "description": "Exhibitor early-bird deadline for CINTE Techtextil China 2027 (31 Aug-2 Sep 2027, Shanghai New International Expo Centre). Relevant to technical textiles, nonwovens, filtration and processing equipment; the 2026 edition had an electrospun nanofiber materials zone.",
+      "description": "Soft deadline. Exhibitor early-bird deadline for CINTE Techtextil China 2027 (31 Aug-2 Sep 2027, Shanghai New International Expo Centre). Relevant to technical textiles, nonwovens, filtration and processing equipment; the 2026 edition had an electrospun nanofiber materials zone.",
       "end_exclusive": "2027-01-23",
       "location": "Online",
       "start": "2027-01-22",
-      "title": "Deadline: CINTE Techtextil China 2027 exhibitor early bird",
+      "title": "Deadline [Soft]: CINTE Techtextil China 2027 exhibitor early bird",
       "uid": "cinte-techtextil-china-2027-early-bird@nanofiber-events",
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
     },
@@ -65,20 +65,20 @@
       "url": "https://www.hktechathon.com/zh-hk"
     },
     {
-      "title": "Deadline: JUMPSTARTER SCALE first application deadline",
+      "title": "Deadline [Hard]: JUMPSTARTER SCALE first application deadline",
       "start": "2027-01-31",
       "end_exclusive": "2027-02-01",
       "location": "Online submission",
-      "description": "First application deadline for JUMPSTARTER SCALE 2027 (Alibaba Entrepreneurs Fund). SCALE is aimed at growth-stage/post-revenue founders expanding globally via Hong Kong, with investor, corporate and ecosystem-partner access; applications are reviewed on a rolling basis. Check stage fit before applying; the BUILD track may suit earlier-stage founders.",
+      "description": "Hard deadline. First application deadline for JUMPSTARTER SCALE 2027 (Alibaba Entrepreneurs Fund). SCALE is aimed at growth-stage/post-revenue founders expanding globally via Hong Kong, with investor, corporate and ecosystem-partner access; applications are reviewed on a rolling basis. Check stage fit before applying; the BUILD track may suit earlier-stage founders.",
       "uid": "jumpstarter-scale-2027-first-deadline@nanofiber-events",
       "url": "https://apply.jumpstarter.hk/web/en/challenges"
     },
     {
-      "title": "Deadline: Lee Kuan Yew Global Business Plan Competition early bird",
+      "title": "Deadline [Soft]: Lee Kuan Yew Global Business Plan Competition early bird",
       "start": "2027-01-31",
       "end_exclusive": "2027-02-01",
       "location": "Online submission",
-      "description": "Early-bird deadline (23:59 SGT) for the 13th Lee Kuan Yew Global Business Plan Competition, a deep-tech urban solutions and sustainability pitch competition. Beta category is pre-revenue with IP/academic research; Infinity is revenue-generating up to Series A. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Final deadline 31 Mar 2027; Grand Finals Week 28 Sep-1 Oct 2027 in Singapore.",
+      "description": "Soft deadline. Early-bird deadline (23:59 SGT) for the 13th Lee Kuan Yew Global Business Plan Competition, a deep-tech urban solutions and sustainability pitch competition. Beta category is pre-revenue with IP/academic research; Infinity is revenue-generating up to Series A. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Final deadline 31 Mar 2027; Grand Finals Week 28 Sep-1 Oct 2027 in Singapore.",
       "uid": "lkygbpc-2027-early-bird-deadline@nanofiber-events",
       "url": "https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competition/"
     },
@@ -90,6 +90,15 @@
       "title": "MD&M West 2027",
       "uid": "mdm-west-2027@nanofiber-events",
       "url": "https://www.mdmwest.com/"
+    },
+    {
+      "title": "Deadline [Hard]: Dornbirn GFC 2027 presentation proposals",
+      "start": "2027-02-15",
+      "end_exclusive": "2027-02-16",
+      "location": "Online",
+      "description": "Hard deadline. Official Dornbirn GFC call for papers: deadline for submissions 15 Feb 2027. Proposal needs title, key message and abstract up to 10 sentences.",
+      "uid": "dornbirn-gfc-2027-cfp-deadline@nanofiber-events",
+      "url": "https://www.dornbirn-gfc.com/en/news/details/call-for-papers-2027"
     },
     {
       "description": "Hybrid materials/nanotechnology conferences at Village Hotel Changi, Singapore, with nanofibers and nanowires covered in the scientific programme. Verify organizer and programme quality before registering. Organizer-listed dates include first-round abstract submission closing 29 Dec 2026 and early-bird registration closing 31 Dec 2026.",
@@ -128,22 +137,49 @@
       "url": "https://www.nature.com/naturecareers/event/12866744/-fiber-based-electronics-and-photonics/"
     },
     {
-      "title": "Deadline: Lee Kuan Yew Global Business Plan Competition final submission",
+      "title": "Deadline [Hard]: Lee Kuan Yew Global Business Plan Competition final submission",
       "start": "2027-03-31",
       "end_exclusive": "2027-04-01",
       "location": "Online submission",
-      "description": "Final deadline (23:59 SGT, no extensions) for the 13th Lee Kuan Yew Global Business Plan Competition. Application requires online form, executive summary (max 500 words) and pitch deck (max 20 slides); video optional. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Grand Finals Week 28 Sep-1 Oct 2027 in Singapore includes VC Office Hours.",
+      "description": "Hard deadline. Final deadline (23:59 SGT, no extensions) for the 13th Lee Kuan Yew Global Business Plan Competition. Application requires online form, executive summary (max 500 words) and pitch deck (max 20 slides); video optional. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Grand Finals Week 28 Sep-1 Oct 2027 in Singapore includes VC Office Hours.",
       "uid": "lkygbpc-2027-final-deadline@nanofiber-events",
       "url": "https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competition/"
     },
     {
-      "description": "Speaker submission deadline, according to the organizer page, for BIO-CHINA 2027, the 10th China International Biomaterials Conference & Exhibition (23-25 Apr 2027, Beijing). The event includes electrospinning nanofibers in medical and tissue-regeneration applications.",
+      "description": "Hard deadline. Speaker submission deadline, according to the organizer page, for BIO-CHINA 2027, the 10th China International Biomaterials Conference & Exhibition (23-25 Apr 2027, Beijing). The event includes electrospinning nanofibers in medical and tissue-regeneration applications.",
       "end_exclusive": "2027-04-02",
       "location": "Online submission",
       "start": "2027-04-01",
-      "title": "Deadline: BIO-CHINA 2027 speaker submissions",
+      "title": "Deadline [Hard]: BIO-CHINA 2027 speaker submissions",
       "uid": "bio-china-2027-speaker-deadline@nanofiber-events",
       "url": "http://www.bio-china.net/"
+    },
+    {
+      "title": "Deadline [Hard]: CISCE 2027 exhibitor registration via Guangzhou CCPIT invitation",
+      "start": "2027-04-01",
+      "end_exclusive": "2027-04-02",
+      "location": "Online / local CCPIT council",
+      "description": "Hard deadline for that invitation route. Guangzhou CCPIT invitation reported registration deadline 1 Apr 2027; other local councils had earlier dates, so confirm the correct Hong Kong/mainland route before relying on this date.",
+      "uid": "cisce-2027-exhibitor-deadline@nanofiber-events",
+      "url": "https://www.dingyiexpo.com/blog/cisce-2027-june-16-20-beijing?lang=en"
+    },
+    {
+      "title": "Deadline [Soft]: E-MRS 2027 pre-meeting fee",
+      "start": "2027-04-01",
+      "end_exclusive": "2027-04-02",
+      "location": "Online",
+      "description": "Soft deadline. Lower pre-meeting fee deadline reported as 1 Apr 2027; registration remains possible afterwards until online registration closes.",
+      "uid": "emrs-2027-premeeting-fee-deadline@nanofiber-events",
+      "url": "https://nanohelp.eu/e-mrs-2027-spring-meeting-strasbourg/"
+    },
+    {
+      "title": "CMEF Spring 2027",
+      "start": "2027-04-07",
+      "end_exclusive": "2027-04-11",
+      "location": "National Exhibition and Convention Center, Shanghai, China",
+      "description": "China International Medical Equipment Fair, spring edition. Adjacent medtech manufacturing/customer relevance; official organiser page lists 7-10 Apr 2027 at NECC Shanghai.",
+      "uid": "cmef-spring-2027@nanofiber-events",
+      "url": "https://www.cmef.com.cn/api/v1/cms/public/site/topics/cmef-wycz-en/languages/en-US/versions/147/files/index.html"
     },
     {
       "title": "InnoEX 2027",
@@ -155,6 +191,15 @@
       "url": "https://www.hktdc.com/event/innoex/en"
     },
     {
+      "title": "IE expo Shanghai 2027",
+      "start": "2027-04-20",
+      "end_exclusive": "2027-04-23",
+      "location": "Shanghai New International Expo Centre, Shanghai, China",
+      "description": "Environmental technology exhibition including air pollution control and ventilation. Adjacent relevance for filtration customers/partners; official organiser pages list 20-22 Apr 2027 at SNIEC.",
+      "uid": "ie-expo-shanghai-2027@nanofiber-events",
+      "url": "https://www.ie-expo.com/news/415.html"
+    },
+    {
       "description": "10th China International Biomaterials Conference & Exhibition. Includes electrospinning nanofibers in medical and tissue-regeneration applications. Speaker submissions were listed as due 1 Apr 2027.",
       "end_exclusive": "2027-04-26",
       "location": "Beijing, China",
@@ -162,6 +207,15 @@
       "title": "BIO-CHINA 2027 — 10th China International Biomaterials Conference & Exhibition",
       "uid": "bio-china-2027@nanofiber-events",
       "url": "http://www.bio-china.net/"
+    },
+    {
+      "title": "Deadline [Hard]: E-MRS 2027 online registration closes",
+      "start": "2027-05-10",
+      "end_exclusive": "2027-05-11",
+      "location": "Online",
+      "description": "Hard deadline. Online registration deadline reported as 10 May 2027 for E-MRS Spring Meeting, Strasbourg 17-21 May 2027.",
+      "uid": "emrs-2027-online-registration-deadline@nanofiber-events",
+      "url": "https://nanohelp.eu/e-mrs-2027-spring-meeting-strasbourg/"
     },
     {
       "title": "CIBF 2027 — China International Battery Fair",
@@ -191,6 +245,15 @@
       "url": "https://eventist.com/happening/hong-kong-international-medical-and-healthcare-fair-may-2027/"
     },
     {
+      "title": "China International Supply Chain Expo (CISCE) 2027",
+      "start": "2027-06-16",
+      "end_exclusive": "2027-06-21",
+      "location": "China International Exhibition Centre (Shunyi), Beijing, China",
+      "description": "National supply-chain expo organised by CCPIT, with advanced manufacturing and clean-energy chains. Exhibitor invitations reported 16-20 Jun 2027; verify exact days on official site before booking travel.",
+      "uid": "cisce-2027@nanofiber-events",
+      "url": "https://en.cisce.org.cn/"
+    },
+    {
       "title": "Shenzhen International Nanotechnology and Application Exhibition 2027",
       "start": "2027-06-16",
       "end_exclusive": "2027-06-19",
@@ -209,6 +272,15 @@
       "url": "https://www.nonwoven.org.tw/userUpload/files/ANEX2027_Brochure_ENG.pdf"
     },
     {
+      "title": "Deadline [Soft]: ITMA 2027 visitor early-bird badge",
+      "start": "2027-07-28",
+      "end_exclusive": "2027-07-29",
+      "location": "Online",
+      "description": "Soft deadline. Visitor registration opens 3 Mar 2027; early-bird badge pricing reported valid through 28 Jul 2027, then online/onsite prices rise.",
+      "uid": "itma-2027-early-bird-deadline@nanofiber-events",
+      "url": "https://www.textile-platform.eu/news/itma-2027-visitor-registration-opens-3-march"
+    },
+    {
       "description": "Technical textiles, nonwovens, filtration and processing-equipment exhibition in Shanghai. The 2026 edition had an electrospun nanofiber materials zone covering production equipment and filtration applications. Exhibitor early-bird deadline is 22 Jan 2027.",
       "end_exclusive": "2027-09-03",
       "location": "Shanghai New International Expo Centre, Shanghai, China",
@@ -218,6 +290,15 @@
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
     },
     {
+      "title": "Dornbirn Global Fiber Congress 2027",
+      "start": "2027-09-14",
+      "end_exclusive": "2027-09-17",
+      "location": "Dornbirn, Austria",
+      "description": "66th Dornbirn GFC, fibre/nonwovens/processing congress aligned with ITMA week. Official call for papers lists 14-16 Sep 2027 and submission deadline 15 Feb 2027.",
+      "uid": "dornbirn-gfc-2027@nanofiber-events",
+      "url": "https://www.dornbirn-gfc.com/en/news/details/call-for-papers-2027"
+    },
+    {
       "title": "ITMA 2027",
       "start": "2027-09-16",
       "end_exclusive": "2027-09-23",
@@ -225,6 +306,15 @@
       "description": "Global textile and garment technology exhibition, including nonwovens and production machinery. Relevant for machine builders, nonwoven production technology and strategic partners; visitor registration was listed as opening in March 2027.",
       "uid": "itma-2027@nanofiber-events",
       "url": "https://www.itma.com/for-media/media/press-release-detail/itma-2027-stand-space-application-now-opens"
+    },
+    {
+      "title": "Deadline [Soft]: FILTECH 2027 short-course early-bird fee ends",
+      "start": "2027-10-10",
+      "end_exclusive": "2027-10-11",
+      "location": "Online",
+      "description": "Soft deadline. FILTECH short courses listed at early-bird 560 EUR, regular 680 EUR from 11 Oct 2027, so register by 10 Oct for early-bird pricing.",
+      "uid": "filtech-2027-short-course-early-bird@nanofiber-events",
+      "url": "https://filtech.de/short-courses/course-3-the-world-of-nonwovens/"
     },
     {
       "title": "CHInano 2027",
