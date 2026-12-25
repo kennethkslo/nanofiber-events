@@ -20,6 +20,15 @@
       "url": "https://magnusconferences.com/materials-science/"
     },
     {
+      "description": "Team formation and project/pitch-deck submission deadline for the 11th Hong Kong Techathon+ (finale 28-31 Jan 2027, Hong Kong Science Park). Co-organised by HKSTP and 15 Hong Kong tertiary institutions. The AI+ tracks include sustainability and new energy, and advanced manufacturing and microelectronics. Finale results are scheduled for 25 Jan 2027. Deadline is 23:59 Hong Kong time.",
+      "end_exclusive": "2027-01-12",
+      "location": "Online submission",
+      "start": "2027-01-11",
+      "title": "Deadline: Hong Kong Techathon+ team formation and pitch-deck submission",
+      "uid": "hong-kong-techathon-2027-submission-deadline@nanofiber-events",
+      "url": "https://www.hktechathon.com/zh-hk"
+    },
+    {
       "description": "Abstract submission deadline for the E-MRS 2027 Spring Meeting & Exhibit (17-21 May 2027, Convention & Exhibition Centre of Strasbourg, France), including Symposium V: Electrospun fiber materials. Deadline is 23:59 Paris time; late abstracts will not be accepted. Abstracts are limited to 3,000 characters, plain text, with no submission fee.",
       "end_exclusive": "2027-01-21",
       "location": "Online submission",
@@ -36,6 +45,15 @@
       "title": "Deadline: CINTE Techtextil China 2027 exhibitor early bird",
       "uid": "cinte-techtextil-china-2027-early-bird@nanofiber-events",
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
+    },
+    {
+      "description": "Finale of the 11th Hong Kong Techathon+, co-organised by HKSTP and 15 Hong Kong tertiary institutions. The AI+ tracks include life and health technology; sustainability and new energy; digital economy and smart cities; and advanced manufacturing and microelectronics. Team formation and pitch-deck submission close 11 Jan 2027 at 23:59 Hong Kong time; finale results are scheduled for 25 Jan 2027.",
+      "end_exclusive": "2027-02-01",
+      "location": "Hong Kong Science Park, Hong Kong",
+      "start": "2027-01-28",
+      "title": "Hong Kong Techathon+ 2027 Finale",
+      "uid": "hong-kong-techathon-2027-finale@nanofiber-events",
+      "url": "https://www.hktechathon.com/zh-hk"
     },
     {
       "description": "Medical design and manufacturing exhibition and conference at Anaheim Convention Center. Relevant mainly for electrospinning equipment and nanofibrous medical materials, including Fluidnatek systems. Expo hours listed by the organizer: 9-10 Feb 10:00-17:00 and 11 Feb 10:00-16:00.",
