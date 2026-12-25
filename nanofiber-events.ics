@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Asia/Hong_Kong
 BEGIN:VEVENT
 UID:materials-world-nano-2027-first-round-abstract-deadline@nanofiber-event
  s
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Materials 2027 / World Nano 2027 first-round abstract sub
@@ -21,12 +21,12 @@ DESCRIPTION:First-round abstract submission deadline for Materials 2027 / W
  tering.\n\nDeadline date: 29 Dec 2026\nLocation: Online submission\nWebsit
  e: https://magnusconferences.com/materials-science/
 URL:https://magnusconferences.com/materials-science/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:materials-world-nano-2027-early-bird-deadline@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Materials 2027 / World Nano 2027 early-bird registration
@@ -38,12 +38,12 @@ DESCRIPTION:Early-bird registration deadline for Materials 2027 / World Nan
  te: 31 Dec 2026\nLocation: Online registration\nWebsite: https://magnuscon
  ferences.com/materials-science/
 URL:https://magnusconferences.com/materials-science/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hong-kong-techathon-2027-submission-deadline@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Hong Kong Techathon+ team formation and pitch-deck submis
@@ -57,12 +57,12 @@ DESCRIPTION:Team formation and project/pitch-deck submission deadline for t
  ine is 23:59 Hong Kong time.\n\nDeadline date: 11 Jan 2027\nLocation: Onli
  ne submission\nWebsite: https://www.hktechathon.com/zh-hk
 URL:https://www.hktechathon.com/zh-hk
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-mrs-2027-abstract-deadline@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: E-MRS 2027 Spring Meeting abstract submission
@@ -75,12 +75,12 @@ DESCRIPTION:Abstract submission deadline for the E-MRS 2027 Spring Meeting
  ne date: 20 Jan 2027\nLocation: Online submission\nWebsite: https://www.eu
  ropean-mrs.com/meetings/2027-spring/practical-information
 URL:https://www.european-mrs.com/meetings/2027-spring/practical-information
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cinte-techtextil-china-2027-early-bird@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: CINTE Techtextil China 2027 exhibitor early bird
@@ -95,12 +95,33 @@ DESCRIPTION:Exhibitor early-bird deadline for CINTE Techtextil China 2027 (
 URL:https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-r
  eleases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-chi
  na-2027.html
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sme-growth-compass-2027@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:SME Growth Compass 2027: Funding\, Tech Upgrade\, Market Expansion
+LOCATION:Inno Network\, 1/F\, HKPC Building\, 78 Tat Chee Avenue\, Kowloon\
+ , Hong Kong
+DESCRIPTION:SME ReachOut session on latest government funding\, AI adoption
+  and market expansion\, with possible 20-minute one-to-one consultation (l
+ imited quota\, confirmation required). Relevant to funding intelligence fo
+ r pilot production\, testing and market expansion. Listed time 14:30-17:30
+  HKT.\n\nEvent dates: 22 Jan 2027\nLocation: Inno Network\, 1/F\, HKPC Bui
+ lding\, 78 Tat Chee Avenue\, Kowloon\, Hong Kong\nWebsite: https://www.sta
+ rtmeup.hk/events-detail/sme-reachout-sme-growth-compass-2027-funding-tech-
+ upgrade-market-expansion/
+URL:https://www.startmeup.hk/events-detail/sme-reachout-sme-growth-compass-
+ 2027-funding-tech-upgrade-market-expansion/
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hong-kong-techathon-2027-finale@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Hong Kong Techathon+ 2027 Finale
@@ -114,12 +135,51 @@ DESCRIPTION:Finale of the 11th Hong Kong Techathon+\, co-organised by HKSTP
   31 Jan 2027\nLocation: Hong Kong Science Park\, Hong Kong\nWebsite: https
  ://www.hktechathon.com/zh-hk
 URL:https://www.hktechathon.com/zh-hk
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jumpstarter-scale-2027-first-deadline@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: JUMPSTARTER SCALE first application deadline
+LOCATION:Online submission
+DESCRIPTION:First application deadline for JUMPSTARTER SCALE 2027 (Alibaba 
+ Entrepreneurs Fund). SCALE is aimed at growth-stage/post-revenue founders 
+ expanding globally via Hong Kong\, with investor\, corporate and ecosystem
+ -partner access\; applications are reviewed on a rolling basis. Check stag
+ e fit before applying\; the BUILD track may suit earlier-stage founders.\n
+ \nDeadline date: 31 Jan 2027\nLocation: Online submission\nWebsite: https:
+ //apply.jumpstarter.hk/web/en/challenges
+URL:https://apply.jumpstarter.hk/web/en/challenges
+LAST-MODIFIED:20261225T053136Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lkygbpc-2027-early-bird-deadline@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Lee Kuan Yew Global Business Plan Competition early bird
+LOCATION:Online submission
+DESCRIPTION:Early-bird deadline (23:59 SGT) for the 13th Lee Kuan Yew Globa
+ l Business Plan Competition\, a deep-tech urban solutions and sustainabili
+ ty pitch competition. Beta category is pre-revenue with IP/academic resear
+ ch\; Infinity is revenue-generating up to Series A. Eligibility: at least 
+ one founder must be a current full-time polytechnic/university student or 
+ have graduated within the last five years. Final deadline 31 Mar 2027\; Gr
+ and Finals Week 28 Sep-1 Oct 2027 in Singapore.\n\nDeadline date: 31 Jan 2
+ 027\nLocation: Online submission\nWebsite: https://www.startmeup.hk/13th-l
+ ee-kuan-yew-global-business-plan-competition/
+URL:https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competi
+ tion/
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mdm-west-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270212
 SUMMARY:MD&M West 2027
@@ -131,12 +191,12 @@ DESCRIPTION:Medical design and manufacturing exhibition and conference at A
  Event dates: 09 Feb 2027 to 11 Feb 2027\nLocation: Anaheim Convention Cent
  er\, Anaheim\, California\, USA\nWebsite: https://www.mdmwest.com/
 URL:https://www.mdmwest.com/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:materials-2027-nanofibers@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:Nanofibers track at Materials 2027 / World Nano 2027
@@ -149,12 +209,47 @@ DESCRIPTION:Hybrid materials/nanotechnology conferences at Village Hotel Ch
  Mar 2027 to 20 Mar 2027\nLocation: Village Hotel Changi\, Singapore and on
  line\nWebsite: https://magnusconferences.com/materials-science/
 URL:https://magnusconferences.com/materials-science/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:capital-exchange-2027@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:The Capital Exchange 2027
+LOCATION:Central or Wan Chai\, Hong Kong
+DESCRIPTION:One-day summit on venture capital and startup investing across 
+ Hong Kong and the Greater Bay Area\, convening founders\, funders and inte
+ rnational ecosystem builders. Organised by What You Building? Listed time 
+ 07:00-18:00 HKT\; venue within Central/Wan Chai to be confirmed.\n\nEvent 
+ dates: 20 Mar 2027\nLocation: Central or Wan Chai\, Hong Kong\nWebsite: ht
+ tps://www.startmeup.hk/events-detail/the-capital-exchange/
+URL:https://www.startmeup.hk/events-detail/the-capital-exchange/
+LAST-MODIFIED:20261225T053136Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idea27@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:IDEA27 (INDA)
+LOCATION:Kansas City Convention Center\, Kansas City\, Missouri\, USA
+DESCRIPTION:Major global nonwovens and engineered fabrics exhibition and co
+ nference organized by INDA. RISE conference runs alongside\; an Air Filter
+  Media course is scheduled for 22 Mar 2027. When checked on 21 Dec 2026\, 
+ the official page listed a complimentary show-floor pass and a USD 795 con
+ ference-plus-show pass.\n\nEvent dates: 23 Mar 2027 to 25 Mar 2027\nLocati
+ on: Kansas City Convention Center\, Kansas City\, Missouri\, USA\nWebsite:
+  https://ideashow.org/know-before-you-go/
+URL:https://ideashow.org/know-before-you-go/
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nature-fiber-electronics-photonics-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270325
 SUMMARY:Nature Conference: Fiber-based Electronics and Photonics
@@ -169,30 +264,33 @@ DESCRIPTION:Nature Conference organized with Hong Kong Polytechnic Universi
  ed-electronics-and-photonics/
 URL:https://www.nature.com/naturecareers/event/12866744/-fiber-based-electr
  onics-and-photonics/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:idea27@nanofiber-events
-DTSTAMP:20261225T025550Z
-DTSTART;VALUE=DATE:20270323
-DTEND;VALUE=DATE:20270326
-SUMMARY:IDEA27 (INDA)
-LOCATION:Kansas City Convention Center\, Kansas City\, Missouri\, USA
-DESCRIPTION:Major global nonwovens and engineered fabrics exhibition and co
- nference organized by INDA. RISE conference runs alongside\; an Air Filter
-  Media course is scheduled for 22 Mar 2027. When checked on 21 Dec 2026\, 
- the official page listed a complimentary show-floor pass and a USD 795 con
- ference-plus-show pass.\n\nEvent dates: 23 Mar 2027 to 25 Mar 2027\nLocati
- on: Kansas City Convention Center\, Kansas City\, Missouri\, USA\nWebsite:
-  https://ideashow.org/know-before-you-go/
-URL:https://ideashow.org/know-before-you-go/
-LAST-MODIFIED:20261225T025550Z
+UID:lkygbpc-2027-final-deadline@nanofiber-events
+DTSTAMP:20261225T053136Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Lee Kuan Yew Global Business Plan Competition final submi
+ ssion
+LOCATION:Online submission
+DESCRIPTION:Final deadline (23:59 SGT\, no extensions) for the 13th Lee Kua
+ n Yew Global Business Plan Competition. Application requires online form\,
+  executive summary (max 500 words) and pitch deck (max 20 slides)\; video 
+ optional. Eligibility: at least one founder must be a current full-time po
+ lytechnic/university student or have graduated within the last five years.
+  Grand Finals Week 28 Sep-1 Oct 2027 in Singapore includes VC Office Hours
+ .\n\nDeadline date: 31 Mar 2027\nLocation: Online submission\nWebsite: htt
+ ps://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competition/
+URL:https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competi
+ tion/
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bio-china-2027-speaker-deadline@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: BIO-CHINA 2027 speaker submissions
@@ -204,12 +302,12 @@ DESCRIPTION:Speaker submission deadline\, according to the organizer page\,
   date: 01 Apr 2027\nLocation: Online submission\nWebsite: http://www.bio-c
  hina.net/
 URL:http://www.bio-china.net/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bio-china-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:BIO-CHINA 2027 — 10th China International Biomaterials Conference
@@ -221,12 +319,12 @@ DESCRIPTION:10th China International Biomaterials Conference & Exhibition.
  es: 23 Apr 2027 to 25 Apr 2027\nLocation: Beijing\, China\nWebsite: http:/
  /www.bio-china.net/
 URL:http://www.bio-china.net/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-mrs-2027-spring@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270522
 SUMMARY:E-MRS 2027 Spring Meeting
@@ -238,12 +336,12 @@ DESCRIPTION:European Materials Research Society Spring Meeting & Exhibit\,
  ocation: Convention & Exhibition Centre of Strasbourg\, France\nWebsite: h
  ttps://www.european-mrs.com/meetings/2027-spring-meeting-exhibit
 URL:https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anex-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270626
 SUMMARY:ANEX 2027
@@ -255,12 +353,12 @@ DESCRIPTION:Asia Nonwovens Exhibition & Conference\, organized by ANFA/KNIC
   2027\nLocation: COEX Halls C&D\, Seoul\, South Korea\nWebsite: https://ww
  w.nonwoven.org.tw/userUpload/files/ANEX2027_Brochure_ENG.pdf
 URL:https://www.nonwoven.org.tw/userUpload/files/ANEX2027_Brochure_ENG.pdf
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cinte-techtextil-china-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270903
 SUMMARY:CINTE Techtextil China 2027
@@ -276,12 +374,12 @@ DESCRIPTION:Technical textiles\, nonwovens\, filtration and processing-equi
 URL:https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-r
  eleases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-chi
  na-2027.html
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:filtech-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271119
 SUMMARY:FILTECH 2027
@@ -292,12 +390,12 @@ DESCRIPTION:Filtration and separation exhibition and conference at Koelnmes
   18 Nov 2027\nLocation: Koelnmesse\, Cologne\, Germany\nWebsite: https://f
  iltech.de/exhibition/visitor-registration/
 URL:https://filtech.de/exhibition/visitor-registration/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:since-2027@nanofiber-events
-DTSTAMP:20261225T025550Z
+DTSTAMP:20261225T053136Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271120
 SUMMARY:SINCE 2027
@@ -311,7 +409,7 @@ DESCRIPTION:Shanghai International Nonwovens Exhibition\, a biennial nonwov
  d Convention Center\, Shanghai\, China\nWebsite: https://en.since-expo.com
  /visiting/whyvisit/
 URL:https://en.since-expo.com/visiting/whyvisit/
-LAST-MODIFIED:20261225T025550Z
+LAST-MODIFIED:20261225T053136Z
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

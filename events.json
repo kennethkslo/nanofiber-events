@@ -47,6 +47,15 @@
       "url": "https://texpertisenetwork.messefrankfurt.com/frankfurt/en/about/press-releases/technical-textiles/august-dates-confirmed-for-cinte-techtextil-china-2027.html"
     },
     {
+      "title": "SME Growth Compass 2027: Funding, Tech Upgrade, Market Expansion",
+      "start": "2027-01-22",
+      "end_exclusive": "2027-01-23",
+      "location": "Inno Network, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon, Hong Kong",
+      "description": "SME ReachOut session on latest government funding, AI adoption and market expansion, with possible 20-minute one-to-one consultation (limited quota, confirmation required). Relevant to funding intelligence for pilot production, testing and market expansion. Listed time 14:30-17:30 HKT.",
+      "uid": "sme-growth-compass-2027@nanofiber-events",
+      "url": "https://www.startmeup.hk/events-detail/sme-reachout-sme-growth-compass-2027-funding-tech-upgrade-market-expansion/"
+    },
+    {
       "description": "Finale of the 11th Hong Kong Techathon+, co-organised by HKSTP and 15 Hong Kong tertiary institutions. The AI+ tracks include life and health technology; sustainability and new energy; digital economy and smart cities; and advanced manufacturing and microelectronics. Team formation and pitch-deck submission close 11 Jan 2027 at 23:59 Hong Kong time; finale results are scheduled for 25 Jan 2027.",
       "end_exclusive": "2027-02-01",
       "location": "Hong Kong Science Park, Hong Kong",
@@ -54,6 +63,24 @@
       "title": "Hong Kong Techathon+ 2027 Finale",
       "uid": "hong-kong-techathon-2027-finale@nanofiber-events",
       "url": "https://www.hktechathon.com/zh-hk"
+    },
+    {
+      "title": "Deadline: JUMPSTARTER SCALE first application deadline",
+      "start": "2027-01-31",
+      "end_exclusive": "2027-02-01",
+      "location": "Online submission",
+      "description": "First application deadline for JUMPSTARTER SCALE 2027 (Alibaba Entrepreneurs Fund). SCALE is aimed at growth-stage/post-revenue founders expanding globally via Hong Kong, with investor, corporate and ecosystem-partner access; applications are reviewed on a rolling basis. Check stage fit before applying; the BUILD track may suit earlier-stage founders.",
+      "uid": "jumpstarter-scale-2027-first-deadline@nanofiber-events",
+      "url": "https://apply.jumpstarter.hk/web/en/challenges"
+    },
+    {
+      "title": "Deadline: Lee Kuan Yew Global Business Plan Competition early bird",
+      "start": "2027-01-31",
+      "end_exclusive": "2027-02-01",
+      "location": "Online submission",
+      "description": "Early-bird deadline (23:59 SGT) for the 13th Lee Kuan Yew Global Business Plan Competition, a deep-tech urban solutions and sustainability pitch competition. Beta category is pre-revenue with IP/academic research; Infinity is revenue-generating up to Series A. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Final deadline 31 Mar 2027; Grand Finals Week 28 Sep-1 Oct 2027 in Singapore.",
+      "uid": "lkygbpc-2027-early-bird-deadline@nanofiber-events",
+      "url": "https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competition/"
     },
     {
       "description": "Medical design and manufacturing exhibition and conference at Anaheim Convention Center. Relevant mainly for electrospinning equipment and nanofibrous medical materials, including Fluidnatek systems. Expo hours listed by the organizer: 9-10 Feb 10:00-17:00 and 11 Feb 10:00-16:00.",
@@ -74,13 +101,13 @@
       "url": "https://magnusconferences.com/materials-science/"
     },
     {
-      "description": "Nature Conference organized with Hong Kong Polytechnic University on fiber/textile smart materials, fiber-based electronics and photonics, and nanofabrication. Adjacent to nanofibers rather than filtration. Registration/abstract submission was open when checked on 21 Dec 2026; deadline and fee were not stated on the pages checked.",
-      "end_exclusive": "2027-03-25",
-      "location": "Hong Kong Polytechnic University, Hong Kong",
-      "start": "2027-03-23",
-      "title": "Nature Conference: Fiber-based Electronics and Photonics",
-      "uid": "nature-fiber-electronics-photonics-2027@nanofiber-events",
-      "url": "https://www.nature.com/naturecareers/event/12866744/-fiber-based-electronics-and-photonics/"
+      "title": "The Capital Exchange 2027",
+      "start": "2027-03-20",
+      "end_exclusive": "2027-03-21",
+      "location": "Central or Wan Chai, Hong Kong",
+      "description": "One-day summit on venture capital and startup investing across Hong Kong and the Greater Bay Area, convening founders, funders and international ecosystem builders. Organised by What You Building? Listed time 07:00-18:00 HKT; venue within Central/Wan Chai to be confirmed.",
+      "uid": "capital-exchange-2027@nanofiber-events",
+      "url": "https://www.startmeup.hk/events-detail/the-capital-exchange/"
     },
     {
       "description": "Major global nonwovens and engineered fabrics exhibition and conference organized by INDA. RISE conference runs alongside; an Air Filter Media course is scheduled for 22 Mar 2027. When checked on 21 Dec 2026, the official page listed a complimentary show-floor pass and a USD 795 conference-plus-show pass.",
@@ -90,6 +117,24 @@
       "title": "IDEA27 (INDA)",
       "uid": "idea27@nanofiber-events",
       "url": "https://ideashow.org/know-before-you-go/"
+    },
+    {
+      "description": "Nature Conference organized with Hong Kong Polytechnic University on fiber/textile smart materials, fiber-based electronics and photonics, and nanofabrication. Adjacent to nanofibers rather than filtration. Registration/abstract submission was open when checked on 21 Dec 2026; deadline and fee were not stated on the pages checked.",
+      "end_exclusive": "2027-03-25",
+      "location": "Hong Kong Polytechnic University, Hong Kong",
+      "start": "2027-03-23",
+      "title": "Nature Conference: Fiber-based Electronics and Photonics",
+      "uid": "nature-fiber-electronics-photonics-2027@nanofiber-events",
+      "url": "https://www.nature.com/naturecareers/event/12866744/-fiber-based-electronics-and-photonics/"
+    },
+    {
+      "title": "Deadline: Lee Kuan Yew Global Business Plan Competition final submission",
+      "start": "2027-03-31",
+      "end_exclusive": "2027-04-01",
+      "location": "Online submission",
+      "description": "Final deadline (23:59 SGT, no extensions) for the 13th Lee Kuan Yew Global Business Plan Competition. Application requires online form, executive summary (max 500 words) and pitch deck (max 20 slides); video optional. Eligibility: at least one founder must be a current full-time polytechnic/university student or have graduated within the last five years. Grand Finals Week 28 Sep-1 Oct 2027 in Singapore includes VC Office Hours.",
+      "uid": "lkygbpc-2027-final-deadline@nanofiber-events",
+      "url": "https://www.startmeup.hk/13th-lee-kuan-yew-global-business-plan-competition/"
     },
     {
       "description": "Speaker submission deadline, according to the organizer page, for BIO-CHINA 2027, the 10th China International Biomaterials Conference & Exhibition (23-25 Apr 2027, Beijing). The event includes electrospinning nanofibers in medical and tissue-regeneration applications.",
